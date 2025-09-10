@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mickiewicz 2P</title>
+    <script>
+        function WinOpen_obraz1() {
+            window.open("Tuff1.gif", "okienko1", "toolbar=no,directories=no,menubar=no,height=380,width=200,top=500,left=400");
+        }
+        function WinOpen_obraz2() {
+            window.open("tuff2.gif", "okienko2", "toolbar=no,directories=no,menubar=no,height=380,width=200,top=500,left=700");
+        }
+        function WinOpen_obraz3() {
+            window.open("tuff3.gif", "okienko3", "toolbar=no,directories=no,menubar=no,height=380,width=200,top=500,left=1000");
+        }
+        function WinOpen_obraz4() {
+            window.open("tuff4.gif", "okienko4", "toolbar=no,directories=no,menubar=no,height=380,width=200,top=500,left=1300");
+        }
+        function okno_zamknij() {
+            window.close();
+        }
+    </script>
+</head>
+<body>
+    <center><p style="color:red; font-size:1cm;">Wykonał: Olaf Mickiewicz mój numer w dzienniku 17, czyli mam układ [(17) mod 4=1] układ 1</p></center>
+
+    <form>
+        <center><input type="button" name="przycisk1" value="Obraz 1" onclick="WinOpen_obraz1()">
+        <input type="button" name="przycisk2" value="Obraz 2" onclick="WinOpen_obraz2()">
+        <input type="button" name="przycisk3" value="Obraz 3" onclick="WinOpen_obraz3()">
+        <input type="button" name="przycisk4" value="Obraz 4" onclick="WinOpen_obraz4()">
+        <br><br><br><br>
+        <input type="button" value="zamknij okno" onclick="okno_zamknij()"></center>
+    </form>
+</body>
+</html>
